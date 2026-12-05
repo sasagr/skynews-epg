@@ -5,76 +5,6 @@
     <display-name>Sky News</display-name>
     <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-news-uk.png" />
   </channel>
-  <programme start="20261201200000 +0000" stop="20261201210000 +0000" channel="SkyNews.uk">
-    <title lang="en">UK Tonight With Sarah-Jane Mee</title>
-    <desc lang="en">Sarah-Jane Mee has all the latest news from across the UK.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/ea189940-99fd-46d6-876b-8907faaa87b3/16-9/1024" />
-  </programme>
-  <programme start="20261201210000 +0000" stop="20261201220000 +0000" channel="SkyNews.uk">
-    <title lang="en">The World with Yalda Hakim</title>
-    <desc lang="en">Eyewitness reports, interviews and analysis on the big stories around the world with Yalda Hakim.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/63e9fc77-f787-40f7-977c-dbb5c210338d/16-9/1024" />
-  </programme>
-  <programme start="20261201220000 +0000" stop="20261201223000 +0000" channel="SkyNews.uk">
-    <title lang="en">The Wrap With Anna Botting</title>
-    <desc lang="en">Debate, analysis and insight on the biggest news stories of the day from the UK and around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/4f4414cb-f9e9-4824-b6b3-4f609041fd9b/16-9/1024" />
-  </programme>
-  <programme start="20261201223000 +0000" stop="20261201230000 +0000" channel="SkyNews.uk">
-    <title lang="en">The Wrap With Anna Botting</title>
-    <desc lang="en">Debate, analysis and insight on the biggest news stories of the day from the UK and around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8edd86a3-1eff-4fd8-bebe-9ab85644bb25/16-9/1024" />
-  </programme>
-  <programme start="20261201230000 +0000" stop="20261201233000 +0000" channel="SkyNews.uk">
-    <title lang="en">The Wrap With Anna Botting</title>
-    <desc lang="en">Debate, analysis and insight on the biggest news stories of the day from the UK and around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/f64b634e-20cb-4649-aa49-7e6f63f1080d/16-9/1024" />
-  </programme>
-  <programme start="20261201233000 +0000" stop="20261202000000 +0000" channel="SkyNews.uk">
-    <title lang="en">The Wrap With Anna Botting</title>
-    <desc lang="en">Debate, analysis and insight on the biggest news stories of the day from the UK and around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/c9ba1a77-d75c-4a95-81ce-1e0c19eff7b1/16-9/1024" />
-  </programme>
-  <programme start="20261202000000 +0000" stop="20261202010000 +0000" channel="SkyNews.uk">
-    <title lang="en">Sky News</title>
-    <desc lang="en">A round up of all the latest news from the UK and around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/fbb8de83-1eb6-43cf-ba37-32917975f356/16-9/1024" />
-  </programme>
-  <programme start="20261202010000 +0000" stop="20261202020000 +0000" channel="SkyNews.uk">
-    <title lang="en">Sky News</title>
-    <desc lang="en">A round up of all the latest news from the UK and around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/1ed7bc1c-2277-44a9-9a98-edcac1120970/16-9/1024" />
-  </programme>
-  <programme start="20261202020000 +0000" stop="20261202030000 +0000" channel="SkyNews.uk">
-    <title lang="en">Sky News</title>
-    <desc lang="en">A round up of all the latest news from the UK and around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/bc113a7a-e184-4950-9bc6-08085b6b8e1a/16-9/1024" />
-  </programme>
-  <programme start="20261202030000 +0000" stop="20261202040000 +0000" channel="SkyNews.uk">
-    <title lang="en">Sky News</title>
-    <desc lang="en">A round up of all the latest news from the UK and around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/519523d7-1ceb-4b4b-b628-c95b9cc87660/16-9/1024" />
-  </programme>
-  <programme start="20261202040000 +0000" stop="20261202050000 +0000" channel="SkyNews.uk">
-    <title lang="en">Sky News</title>
-    <desc lang="en">A round up of all the latest news from the UK and around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/b2be208d-0dc8-4935-ab6a-310d04bf0195/16-9/1024" />
-  </programme>
-  <programme start="20261202050000 +0000" stop="20261202060000 +0000" channel="SkyNews.uk">
-    <title lang="en">Sky News</title>
-    <desc lang="en">A round up of all the latest news from the UK and around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/d1cdaf29-d8e0-4013-825d-e5077515a3b4/16-9/1024" />
-  </programme>
-  <programme start="20261202060000 +0000" stop="20261202063000 +0000" channel="SkyNews.uk">
-    <title lang="en">Mornings</title>
-    <desc lang="en">All the big stories of the morning plus news making interviews, analysis and eyewitness reports from around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/fdad043a-3576-4929-a877-8ec29a8d029c/16-9/1024" />
-  </programme>
-  <programme start="20261202063000 +0000" stop="20261202070000 +0000" channel="SkyNews.uk">
-    <title lang="en">Mornings</title>
-    <desc lang="en">All the big stories of the morning plus news making interviews, analysis and eyewitness reports from around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/0c33b2de-4831-4356-916a-2bbf37d4e249/16-9/1024" />
-  </programme>
   <programme start="20261202070000 +0000" stop="20261202073000 +0000" channel="SkyNews.uk">
     <title lang="en">Mornings with Ridge and Frost</title>
     <desc lang="en">All the big stories of the morning plus news making interviews, analysis and eyewitness reports from around the world.</desc>
@@ -2034,5 +1964,215 @@
     <title lang="en">The Wrap With Gillian Joseph</title>
     <desc lang="en">Debate, analysis and insight on the biggest news stories of the day from the UK and around the world.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/4319d9a8-d7b8-4a52-8672-63cca9fcebf2/16-9/1024" />
+  </programme>
+  <programme start="20261212000000 +0000" stop="20261212010000 +0000" channel="SkyNews.uk">
+    <title lang="en">Sky News</title>
+    <desc lang="en">A round up of all the latest news from the UK and around the world.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/8663a5db-ad57-4458-aad2-ecbde9ea7e2a/16-9/1024" />
+  </programme>
+  <programme start="20261212010000 +0000" stop="20261212020000 +0000" channel="SkyNews.uk">
+    <title lang="en">Sky News</title>
+    <desc lang="en">A round up of all the latest news from the UK and around the world.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/cc0dfc0d-8d92-423d-b4fb-0dafdbe68eb6/16-9/1024" />
+  </programme>
+  <programme start="20261212020000 +0000" stop="20261212030000 +0000" channel="SkyNews.uk">
+    <title lang="en">Sky News</title>
+    <desc lang="en">A round up of all the latest news from the UK and around the world.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/6d0d5bfb-f258-4af8-b038-11a2411ef9b4/16-9/1024" />
+  </programme>
+  <programme start="20261212030000 +0000" stop="20261212040000 +0000" channel="SkyNews.uk">
+    <title lang="en">Sky News</title>
+    <desc lang="en">A round up of all the latest news from the UK and around the world.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/2d81854d-6bcb-46bc-8ae1-fa9f45bfe668/16-9/1024" />
+  </programme>
+  <programme start="20261212040000 +0000" stop="20261212050000 +0000" channel="SkyNews.uk">
+    <title lang="en">Sky News</title>
+    <desc lang="en">A round up of all the latest news from the UK and around the world.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/2eecb195-b23a-46f6-bbe7-1c229c79c8df/16-9/1024" />
+  </programme>
+  <programme start="20261212050000 +0000" stop="20261212060000 +0000" channel="SkyNews.uk">
+    <title lang="en">Sky News</title>
+    <desc lang="en">A round up of all the latest news from the UK and around the world.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/1e32a2c2-8f55-4b48-b35e-9b1a3a21fc5f/16-9/1024" />
+  </programme>
+  <programme start="20261212060000 +0000" stop="20261212063000 +0000" channel="SkyNews.uk">
+    <title lang="en">Mornings with Jones and Melbourne</title>
+    <desc lang="en">All the big stories of the morning plus news making interviews, analysis and eyewitness reports from around the world.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/4eba78c1-ac32-4bad-afaf-8da24dbffea1/16-9/1024" />
+  </programme>
+  <programme start="20261212063000 +0000" stop="20261212070000 +0000" channel="SkyNews.uk">
+    <title lang="en">Mornings with Jones and Melbourne</title>
+    <desc lang="en">All the big stories of the morning plus news making interviews, analysis and eyewitness reports from around the world.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/6a1597ca-9ba3-42ef-a19f-12e45acc3cdb/16-9/1024" />
+  </programme>
+  <programme start="20261212070000 +0000" stop="20261212073000 +0000" channel="SkyNews.uk">
+    <title lang="en">Mornings with Jones and Melbourne</title>
+    <desc lang="en">All the big stories of the morning plus news making interviews, analysis and eyewitness reports from around the world.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/bd0d5f2d-c935-440a-ad3b-f5136b707a04/16-9/1024" />
+  </programme>
+  <programme start="20261212073000 +0000" stop="20261212080000 +0000" channel="SkyNews.uk">
+    <title lang="en">Mornings with Jones and Melbourne</title>
+    <desc lang="en">All the big stories of the morning plus news making interviews, analysis and eyewitness reports from around the world.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/cc7bce6e-2590-4119-a6ae-2d9ce71fa785/16-9/1024" />
+  </programme>
+  <programme start="20261212080000 +0000" stop="20261212083000 +0000" channel="SkyNews.uk">
+    <title lang="en">Mornings with Jones and Melbourne</title>
+    <desc lang="en">All the big stories of the morning plus news making interviews, analysis and eyewitness reports from around the world.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/e9cb06cd-9951-43ac-9c41-83d0dd106a4d/16-9/1024" />
+  </programme>
+  <programme start="20261212083000 +0000" stop="20261212090000 +0000" channel="SkyNews.uk">
+    <title lang="en">Mornings with Jones and Melbourne</title>
+    <desc lang="en">All the big stories of the morning plus news making interviews, analysis and eyewitness reports from around the world.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/7ae8552e-da1b-4470-b24a-806fea4d5a1e/16-9/1024" />
+  </programme>
+  <programme start="20261212090000 +0000" stop="20261212093000 +0000" channel="SkyNews.uk">
+    <title lang="en">Mornings with Jones and Melbourne</title>
+    <desc lang="en">All the big stories of the morning plus news making interviews, analysis and eyewitness reports from around the world.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/4fe7e1b2-2040-4bbd-ab47-69fac7bf39ae/16-9/1024" />
+  </programme>
+  <programme start="20261212093000 +0000" stop="20261212100000 +0000" channel="SkyNews.uk">
+    <title lang="en">Mornings with Jones and Melbourne</title>
+    <desc lang="en">All the big stories of the morning plus news making interviews, analysis and eyewitness reports from around the world.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/10097e91-3fa2-4c9a-a160-213d38146163/16-9/1024" />
+  </programme>
+  <programme start="20261212100000 +0000" stop="20261212103000 +0000" channel="SkyNews.uk">
+    <title lang="en">Sky News Today with Sam Washington</title>
+    <desc lang="en">Breaking news, developing stories and live events from Sky News correspondents in the UK and around the world.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/b9c70a01-d6e0-4e7e-b320-84f69bc3a510/16-9/1024" />
+  </programme>
+  <programme start="20261212103000 +0000" stop="20261212110000 +0000" channel="SkyNews.uk">
+    <title lang="en">Sky News Today With Matt Barbet</title>
+    <desc lang="en">Breaking news, developing stories and live events from Sky News correspondents in the UK and around the world.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/c4df1338-7cf2-428c-9766-d7710997c1cf/16-9/1024" />
+  </programme>
+  <programme start="20261212110000 +0000" stop="20261212113000 +0000" channel="SkyNews.uk">
+    <title lang="en">Sky News Today with Sam Washington</title>
+    <desc lang="en">Breaking news, developing stories and live events from Sky News correspondents in the UK and around the world.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/c8fa9ea4-716d-4479-8811-f1031f8a237c/16-9/1024" />
+  </programme>
+  <programme start="20261212113000 +0000" stop="20261212120000 +0000" channel="SkyNews.uk">
+    <title lang="en">Sky News Today with Sam Washington</title>
+    <desc lang="en">Breaking news, developing stories and live events from Sky News correspondents in the UK and around the world.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/617b8d84-38b3-455f-a29d-e10e4e21827f/16-9/1024" />
+  </programme>
+  <programme start="20261212120000 +0000" stop="20261212123000 +0000" channel="SkyNews.uk">
+    <title lang="en">Sky News Today with Sam Washington</title>
+    <desc lang="en">Breaking news, developing stories and live events from Sky News correspondents in the UK and around the world.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/decaee48-ed78-47ce-908c-130a81fb6ae5/16-9/1024" />
+  </programme>
+  <programme start="20261212123000 +0000" stop="20261212130000 +0000" channel="SkyNews.uk">
+    <title lang="en">Sky News Today with Sam Washington</title>
+    <desc lang="en">Breaking news, developing stories and live events from Sky News correspondents in the UK and around the world.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/2e4ef44a-a82c-4cee-bdb5-e10ffb118bfa/16-9/1024" />
+  </programme>
+  <programme start="20261212130000 +0000" stop="20261212133000 +0000" channel="SkyNews.uk">
+    <title lang="en">Sky News Today with Sam Washington</title>
+    <desc lang="en">Breaking news, developing stories and live events from Sky News correspondents in the UK and around the world.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/c3c72294-edfa-4f30-8274-a5d0a5b093aa/16-9/1024" />
+  </programme>
+  <programme start="20261212133000 +0000" stop="20261212140000 +0000" channel="SkyNews.uk">
+    <title lang="en">Sky News Today</title>
+    <desc lang="en">Breaking news, developing stories and live events from Sky News correspondents in the UK and around the world.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/359d86cd-b8a2-448a-8742-62eb759a75aa/16-9/1024" />
+  </programme>
+  <programme start="20261212140000 +0000" stop="20261212143000 +0000" channel="SkyNews.uk">
+    <title lang="en">Sky News Today</title>
+    <desc lang="en">Breaking news, developing stories and live events from Sky News correspondents in the UK and around the world.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/7ee6eb68-18ee-49d3-812a-bb65590740b2/16-9/1024" />
+  </programme>
+  <programme start="20261212143000 +0000" stop="20261212150000 +0000" channel="SkyNews.uk">
+    <title lang="en">Sky News Today</title>
+    <desc lang="en">Breaking news, developing stories and live events from Sky News correspondents in the UK and around the world.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/a28954fe-a3a6-4646-91a2-2d69c7af39cb/16-9/1024" />
+  </programme>
+  <programme start="20261212150000 +0000" stop="20261212153000 +0000" channel="SkyNews.uk">
+    <title lang="en">Sky News Today</title>
+    <desc lang="en">Breaking news, developing stories and live events from Sky News correspondents in the UK and around the world.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/867e4b29-701c-4897-b2bd-6566501dcb24/16-9/1024" />
+  </programme>
+  <programme start="20261212153000 +0000" stop="20261212160000 +0000" channel="SkyNews.uk">
+    <title lang="en">Sky News Today</title>
+    <desc lang="en">Breaking news, developing stories and live events from Sky News correspondents in the UK and around the world.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/fef7c29f-a9fd-4b9b-a9c4-25f4db8df7f1/16-9/1024" />
+  </programme>
+  <programme start="20261212160000 +0000" stop="20261212163000 +0000" channel="SkyNews.uk">
+    <title lang="en">Sky News Today</title>
+    <desc lang="en">Breaking news, developing stories and live events from Sky News correspondents in the UK and around the world.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/7eeb8292-6e0b-425d-ada5-321957c2cc18/16-9/1024" />
+  </programme>
+  <programme start="20261212163000 +0000" stop="20261212170000 +0000" channel="SkyNews.uk">
+    <title lang="en">Sky News Today</title>
+    <desc lang="en">Breaking news, developing stories and live events from Sky News correspondents in the UK and around the world.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/3d5343ec-46ef-4041-bf2d-76e0834d3100/16-9/1024" />
+  </programme>
+  <programme start="20261212170000 +0000" stop="20261212173000 +0000" channel="SkyNews.uk">
+    <title lang="en">News Hour with Jonathan Samuels</title>
+    <desc lang="en">A comprehensive round-up of the days biggest news stories, including analysis and insight from Sky News correspondents.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/7eee0d80-da05-4bd6-ad6d-432bcccc5143/16-9/1024" />
+  </programme>
+  <programme start="20261212173000 +0000" stop="20261212180000 +0000" channel="SkyNews.uk">
+    <title lang="en">News Hour with Jonathan Samuels</title>
+    <desc lang="en">A comprehensive round-up of the days biggest news stories, including analysis and insight from Sky News correspondents.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/85f1eb0f-cd3b-45d9-a5f1-f188ce71d2ed/16-9/1024" />
+  </programme>
+  <programme start="20261212180000 +0000" stop="20261212183000 +0000" channel="SkyNews.uk">
+    <title lang="en">News Hour with Jonathan Samuels</title>
+    <desc lang="en">A comprehensive round-up of the days biggest news stories, including analysis and insight from Sky News correspondents.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/a9e82dec-9584-40df-ad22-3f9f3a7a5f0a/16-9/1024" />
+  </programme>
+  <programme start="20261212183000 +0000" stop="20261212190000 +0000" channel="SkyNews.uk">
+    <title lang="en">News Hour with Jonathan Samuels</title>
+    <desc lang="en">A comprehensive round-up of the days biggest news stories, including analysis and insight from Sky News correspondents.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/6a3e3e40-1b0e-4f03-b34d-f4e943adbb59/16-9/1024" />
+  </programme>
+  <programme start="20261212190000 +0000" stop="20261212193000 +0000" channel="SkyNews.uk">
+    <title lang="en">Sky News</title>
+    <desc lang="en">A comprehensive round-up of the main news stories of the day from the UK and around the world.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/9fb21ab2-87e8-47c5-8594-aca51f9ee4a8/16-9/1024" />
+  </programme>
+  <programme start="20261212193000 +0000" stop="20261212200000 +0000" channel="SkyNews.uk">
+    <title lang="en">Backstory With Cathy Newman</title>
+    <desc lang="en">Cathy interviews people at the heart of some of the most defining stories of recent history, to examine what happened and why it mattered.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/f7146dc2-b443-4772-bbc6-38147aeb47eb/16-9/1024" />
+  </programme>
+  <programme start="20261212200000 +0000" stop="20261212203000 +0000" channel="SkyNews.uk">
+    <title lang="en">Sky News</title>
+    <desc lang="en">A comprehensive round-up of the main news stories of the day from the UK and around the world.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/08e496c9-ce87-405d-8e57-4f180d10e17b/16-9/1024" />
+  </programme>
+  <programme start="20261212203000 +0000" stop="20261212210000 +0000" channel="SkyNews.uk">
+    <title lang="en">UK Tonight Highlights</title>
+    <desc lang="en">Another chance to see the big interviews this week on UK Tonight with Sarah-Jane Mee.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/c3ce1ecc-152e-4d3a-a1a0-a13c119b4ed6/16-9/1024" />
+  </programme>
+  <programme start="20261212210000 +0000" stop="20261212213000 +0000" channel="SkyNews.uk">
+    <title lang="en">Sky News</title>
+    <desc lang="en">A comprehensive round-up of the main news stories of the day from the UK and around the world.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/04d7ffb1-1e08-4551-866c-a0d7e69b0e0c/16-9/1024" />
+  </programme>
+  <programme start="20261212213000 +0000" stop="20261212220000 +0000" channel="SkyNews.uk">
+    <title lang="en">The World with Yalda Hakim</title>
+    <desc lang="en">Eyewitness reports, interviews and analysis on the big stories around the world with Yalda Hakim.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/873e182b-7f04-4e6f-96fa-4b9dc6c96f6a/16-9/1024" />
+  </programme>
+  <programme start="20261212220000 +0000" stop="20261212223000 +0000" channel="SkyNews.uk">
+    <title lang="en">The Wrap With Gillian Joseph</title>
+    <desc lang="en">Debate, analysis and insight on the biggest news stories of the day from the UK and around the world.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/c99371bb-6837-4d39-bf20-6eeb6488c285/16-9/1024" />
+  </programme>
+  <programme start="20261212223000 +0000" stop="20261212230000 +0000" channel="SkyNews.uk">
+    <title lang="en">The Wrap With Gillian Joseph</title>
+    <desc lang="en">Debate, analysis and insight on the biggest news stories of the day from the UK and around the world.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/63724698-15b3-4fe8-86f7-86f17494d2ad/16-9/1024" />
+  </programme>
+  <programme start="20261212230000 +0000" stop="20261212233000 +0000" channel="SkyNews.uk">
+    <title lang="en">The Wrap With Gillian Joseph</title>
+    <desc lang="en">Debate, analysis and insight on the biggest news stories of the day from the UK and around the world.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/fd604bc4-9b51-4433-ba79-c2edb98cce81/16-9/1024" />
+  </programme>
+  <programme start="20261212233000 +0000" stop="20261213000000 +0000" channel="SkyNews.uk">
+    <title lang="en">The Wrap With Gillian Joseph</title>
+    <desc lang="en">Debate, analysis and insight on the biggest news stories of the day from the UK and around the world.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/4fcfa007-0c6f-4668-9b89-4db377d848db/16-9/1024" />
   </programme>
 </tv>
