@@ -5,56 +5,6 @@
     <display-name>Sky News</display-name>
     <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-news-uk.png" />
   </channel>
-  <programme start="20261215143000 +0000" stop="20261215150000 +0000" channel="SkyNews.uk">
-    <title lang="en">Sky News Today with Jayne Secker</title>
-    <desc lang="en">Breaking news, developing stories and live events from Sky News correspondents in the UK and around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/f5c31762-eb4d-47f5-8050-f4bc2e4f02f4/16-9/1024" />
-  </programme>
-  <programme start="20261215150000 +0000" stop="20261215153000 +0000" channel="SkyNews.uk">
-    <title lang="en">Sky News Today with Jayne Secker</title>
-    <desc lang="en">Breaking news, developing stories and live events from Sky News correspondents in the UK and around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/7592595a-1105-4e23-8462-c3df9423198a/16-9/1024" />
-  </programme>
-  <programme start="20261215153000 +0000" stop="20261215160000 +0000" channel="SkyNews.uk">
-    <title lang="en">Sky News Today with Jayne Secker</title>
-    <desc lang="en">Breaking news, developing stories and live events from Sky News correspondents in the UK and around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/7b54e749-50ed-4cd6-bb79-ef188db6479c/16-9/1024" />
-  </programme>
-  <programme start="20261215160000 +0000" stop="20261215163000 +0000" channel="SkyNews.uk">
-    <title lang="en">Sky News Today with Jayne Secker</title>
-    <desc lang="en">Breaking news, developing stories and live events from Sky News correspondents in the UK and around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/0420293c-5e8a-4df5-b197-e4b455686c86/16-9/1024" />
-  </programme>
-  <programme start="20261215163000 +0000" stop="20261215170000 +0000" channel="SkyNews.uk">
-    <title lang="en">Sky News Today with Jayne Secker</title>
-    <desc lang="en">Breaking news, developing stories and live events from Sky News correspondents in the UK and around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/3f22a925-ed17-4af8-8342-3f741b0b1a17/16-9/1024" />
-  </programme>
-  <programme start="20261215170000 +0000" stop="20261215173000 +0000" channel="SkyNews.uk">
-    <title lang="en">The News Hour With Mark Austin</title>
-    <desc lang="en">A comprehensive round-up of the day's biggest news stories, including analysis and insight from Sky News correspondents.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/2c9005db-d726-4604-bd48-ab9a1df36cc2/16-9/1024" />
-  </programme>
-  <programme start="20261215173000 +0000" stop="20261215180000 +0000" channel="SkyNews.uk">
-    <title lang="en">The News Hour With Mark Austin</title>
-    <desc lang="en">A comprehensive round-up of the day's biggest news stories, including analysis and insight from Sky News correspondents.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/6dd8b24f-1be8-4f3c-9753-6af59c81041d/16-9/1024" />
-  </programme>
-  <programme start="20261215180000 +0000" stop="20261215183000 +0000" channel="SkyNews.uk">
-    <title lang="en">The News Hour With Mark Austin</title>
-    <desc lang="en">A comprehensive round-up of the day's biggest news stories, including analysis and insight from Sky News correspondents.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/baa2066c-2272-4f4a-9681-33dc9fafb7fd/16-9/1024" />
-  </programme>
-  <programme start="20261215183000 +0000" stop="20261215190000 +0000" channel="SkyNews.uk">
-    <title lang="en">The News Hour With Mark Austin</title>
-    <desc lang="en">A comprehensive round-up of the day's biggest news stories, including analysis and insight from Sky News correspondents.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8d2f1998-3e6b-4fbb-b18c-280b591c1198/16-9/1024" />
-  </programme>
-  <programme start="20261215190000 +0000" stop="20261215200000 +0000" channel="SkyNews.uk">
-    <title lang="en">The Cathy Newman Show</title>
-    <desc lang="en">Cathy Newman presents the day's biggest stories, including news-making interviews, debate and straight-talking analysis from Westminster and beyond.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/00741b36-fb0d-406d-a499-37467804feca/16-9/1024" />
-  </programme>
   <programme start="20261215200000 +0000" stop="20261215210000 +0000" channel="SkyNews.uk">
     <title lang="en">UK Tonight With Sarah-Jane Mee</title>
     <desc lang="en">Sarah-Jane Mee has all the latest news from across the UK.</desc>
