@@ -5,26 +5,6 @@
     <display-name>Sky News</display-name>
     <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-news-uk.png" />
   </channel>
-  <programme start="20261216190000 +0000" stop="20261216200000 +0000" channel="SkyNews.uk">
-    <title lang="en">The Cathy Newman Show</title>
-    <desc lang="en">Cathy Newman presents the day's biggest stories, including news-making interviews, debate and straight-talking analysis from Westminster and beyond.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/9e2da6a9-790f-4e58-911e-1f04bd8b39c9/16-9/1024" />
-  </programme>
-  <programme start="20261216200000 +0000" stop="20261216210000 +0000" channel="SkyNews.uk">
-    <title lang="en">UK Tonight With Sarah-Jane Mee</title>
-    <desc lang="en">Sarah-Jane Mee has all the latest news from across the UK.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/370d656b-fe7b-43b5-b99c-01f0a1fcf883/16-9/1024" />
-  </programme>
-  <programme start="20261216210000 +0000" stop="20261216220000 +0000" channel="SkyNews.uk">
-    <title lang="en">The World with Yalda Hakim</title>
-    <desc lang="en">Eyewitness reports, interviews and analysis on the big stories around the world with Yalda Hakim.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/63cef8c9-da43-4fc8-8eb3-da666f126d89/16-9/1024" />
-  </programme>
-  <programme start="20261216220000 +0000" stop="20261216223000 +0000" channel="SkyNews.uk">
-    <title lang="en">The Wrap With Anna Botting</title>
-    <desc lang="en">Debate, analysis and insight on the biggest news stories of the day from the UK and around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/408a7cea-e05e-4e76-a9f4-62ff2c3069be/16-9/1024" />
-  </programme>
   <programme start="20261216223000 +0000" stop="20261216230000 +0000" channel="SkyNews.uk">
     <title lang="en">The Wrap With Anna Botting</title>
     <desc lang="en">Debate, analysis and insight on the biggest news stories of the day from the UK and around the world.</desc>
