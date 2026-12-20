@@ -5,31 +5,6 @@
     <display-name>Sky News</display-name>
     <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-news-uk.png" />
   </channel>
-  <programme start="20261217190000 +0000" stop="20261217200000 +0000" channel="SkyNews.uk">
-    <title lang="en">The Cathy Newman Show</title>
-    <desc lang="en">Cathy Newman presents the day's biggest stories, including news-making interviews, debate and straight-talking analysis from Westminster and beyond.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/1a34d2ee-e070-469d-a3b5-b3848fde6381/16-9/1024" />
-  </programme>
-  <programme start="20261217200000 +0000" stop="20261217210000 +0000" channel="SkyNews.uk">
-    <title lang="en">UK Tonight With Sarah-Jane Mee</title>
-    <desc lang="en">Sarah-Jane Mee has all the latest news from across the UK.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/b4a3d5fb-8033-449f-be3f-479f2816ea16/16-9/1024" />
-  </programme>
-  <programme start="20261217210000 +0000" stop="20261217220000 +0000" channel="SkyNews.uk">
-    <title lang="en">The World with Yalda Hakim</title>
-    <desc lang="en">Eyewitness reports, interviews and analysis on the big stories around the world with Yalda Hakim.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/793fb1c1-6fb5-4fdb-95ce-b1ed9292ef98/16-9/1024" />
-  </programme>
-  <programme start="20261217220000 +0000" stop="20261217223000 +0000" channel="SkyNews.uk">
-    <title lang="en">The Wrap With Anna Botting</title>
-    <desc lang="en">Debate, analysis and insight on the biggest news stories of the day from the UK and around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/441e191c-4eca-4d4c-a7df-43af6e4db522/16-9/1024" />
-  </programme>
-  <programme start="20261217223000 +0000" stop="20261217230000 +0000" channel="SkyNews.uk">
-    <title lang="en">The Wrap With Anna Botting</title>
-    <desc lang="en">Debate, analysis and insight on the biggest news stories of the day from the UK and around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/f2539bce-b990-4d30-9052-e52004789ffa/16-9/1024" />
-  </programme>
   <programme start="20261217230000 +0000" stop="20261217233000 +0000" channel="SkyNews.uk">
     <title lang="en">The Wrap With Anna Botting</title>
     <desc lang="en">Debate, analysis and insight on the biggest news stories of the day from the UK and around the world.</desc>
