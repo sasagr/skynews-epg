@@ -5,31 +5,6 @@
     <display-name>Sky News</display-name>
     <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-news-uk.png" />
   </channel>
-  <programme start="20261222000000 +0000" stop="20261222010000 +0000" channel="SkyNews.uk">
-    <title lang="en">Sky News</title>
-    <desc lang="en">A round up of all the latest news from the UK and around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/47f73c19-0fb0-4d9c-8089-4c162d96094e/16-9/1024" />
-  </programme>
-  <programme start="20261222010000 +0000" stop="20261222020000 +0000" channel="SkyNews.uk">
-    <title lang="en">Sky News</title>
-    <desc lang="en">A round up of all the latest news from the UK and around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/abc70d87-339c-4ebe-a33c-51308ee4b053/16-9/1024" />
-  </programme>
-  <programme start="20261222020000 +0000" stop="20261222030000 +0000" channel="SkyNews.uk">
-    <title lang="en">Sky News</title>
-    <desc lang="en">A round up of all the latest news from the UK and around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/ab3e5089-a670-40b5-b1fb-a77dc37ee7ab/16-9/1024" />
-  </programme>
-  <programme start="20261222030000 +0000" stop="20261222040000 +0000" channel="SkyNews.uk">
-    <title lang="en">Sky News</title>
-    <desc lang="en">A round up of all the latest news from the UK and around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/399d1a69-7c38-4f2d-aa5b-53d68e690c54/16-9/1024" />
-  </programme>
-  <programme start="20261222040000 +0000" stop="20261222050000 +0000" channel="SkyNews.uk">
-    <title lang="en">Sky News</title>
-    <desc lang="en">A round up of all the latest news from the UK and around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/1a9a95e9-b2fa-4bb8-908e-ef702e6d61e9/16-9/1024" />
-  </programme>
   <programme start="20261222050000 +0000" stop="20261222060000 +0000" channel="SkyNews.uk">
     <title lang="en">Sky News</title>
     <desc lang="en">A round up of all the latest news from the UK and around the world.</desc>
